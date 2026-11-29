@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Cyber &amp; Regulator Watch</title>
+<meta name="description" content="A daily bulletin of notable cyber threats and government and regulator updates for financial-services risk readers.">
+</head>
+<body>
+<!-- page:start -->
+<title>Cyber & Regulator Watch</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a daily bulletin for a financial-services risk reader
+   IDEA a central bank's weekly risk bulletin: finding up top, ruled ledger below
+   PICTURE a dated dot ledger: each incident or ruling placed on one shared 10-day axis
+   COLOUR white, ink #14161a, deep teal #0b5d63 for incidents, slate for regulators
+   TYPE Libre Caslon Text + Inter
+   LAYOUT title and finding across the top, ledger full width, then two ruled sections; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e8ecec);--soft:light-dark(#4b5157,#a7b0b3);--rule:light-dark(#dfe3e5,#22302f);--teal:light-dark(#0b5d63,#4fb3b9);--slate:light-dark(#8a6d1f,#d8b85a);--tint:light-dark(#f1f6f6,#122022)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,-apple-system,"Segoe UI",sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1080px;margin:0 auto}
+.head{border-bottom:3px solid var(--ink)}
+.mast{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-size:14px;color:var(--soft);margin-bottom:18px}
+.mast strong{color:var(--ink);font-weight:600}
+h1{font-family:"Libre Caslon Text",Georgia,serif;font-weight:400;font-size:clamp(32px,4.6vw,50px);line-height:1.08;letter-spacing:-.02em;margin:0 0 14px;max-width:22ch}
+.lede{font-size:17px;color:var(--soft);max-width:66ch;margin:0}
+.ledger{margin-top:30px}
+.axis,.row{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:16px;align-items:center}
+.axis{font-size:13px;color:var(--soft);padding-bottom:6px;border-bottom:1px solid var(--rule)}
+.ticks{position:relative;height:18px}
+.ticks span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.ticks span:first-child{transform:none}
+.ticks span:last-child{transform:translateX(-100%)}
+.row{padding:9px 0;border-bottom:1px solid var(--rule);font-size:14px}
+.row .lab{font-weight:500}
+.track{position:relative;height:18px}
+.track::before{content:"";position:absolute;left:0;right:0;top:50%;border-top:1px dotted var(--rule)}
+.dot{position:absolute;top:50%;left:var(--x);width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:var(--teal)}
+.dot.reg{background:var(--slate);border-radius:2px;transform:rotate(45deg)}
+.key{display:flex;flex-wrap:wrap;gap:18px;font-size:13px;color:var(--soft);margin-top:10px}
+.key i{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--teal);margin-right:6px;vertical-align:-1px}
+.key i.reg{background:var(--slate);border-radius:1px;transform:rotate(45deg)}
+.cols{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+h2{font-family:"Libre Caslon Text",Georgia,serif;font-weight:700;font-size:22px;line-height:1.2;margin:0 0 4px}
+.sub{font-size:14px;color:var(--soft);margin:0 0 14px}
+ol{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
+li{padding:14px 0;border-bottom:1px solid var(--rule)}
+.meta{font-size:13px;color:var(--soft);margin-bottom:3px}
+.meta b{color:var(--teal);font-weight:600}
+.reglist .meta b{color:var(--slate)}
+li h3{font-size:16px;font-weight:600;margin:0 0 4px;line-height:1.35}
+li p{margin:0;font-size:15px;color:var(--soft)}
+li a{color:var(--ink);text-decoration-color:var(--rule);text-underline-offset:3px}
+li a:hover{text-decoration-color:var(--teal)}
+q{quotes:"\201C" "\201D"}
+.why{margin-top:6px;font-size:14px;color:var(--ink);background:var(--tint);padding:8px 10px;border-left:3px solid var(--teal)}
+.reglist .why{border-left-color:var(--slate)}
+.foot{font-size:13px;color:var(--soft);border-top:1px solid var(--rule)}
+@media(max-width:760px){.cols{grid-template-columns:1fr}}
+@media(max-width:600px){.axis,.row{grid-template-columns:minmax(0,9.5em) minmax(0,1fr);gap:10px}.row{font-size:13px}.ticks span.mid{display:none}}
+</style>
+
+<header class="band head"><div class="wrap">
+  <div class="mast"><span><strong>Cyber &amp; Regulator Watch</strong> · Financial services, supply chain, AI</span><span id="updated">Updated Sunday, November 29, 2026</span></div>
+  <h1>College Board says hackers used AI tools, as the week's breaches pile up</h1>
+  <p class="lede">The College Board disclosed a breach it says involved sophisticated AI tools and paused access to its CSS Profile financial-aid form. An AP source says the Air Force Cloud One intrusion did not reach mission-critical or classified systems. CISA's deadline for newly listed Drupal and GeoServer flaws falls tomorrow, November 30.</p>
+
+  <div class="ledger" role="img" aria-label="Dot ledger of incidents and regulator actions from November 20 to 29">
+    <div class="axis"><span>Item</span><div class="ticks"><span style="left:0">Nov 20</span><span class="mid" style="left:33.3%">Nov 23</span><span class="mid" style="left:66.7%">Nov 26</span><span style="left:100%">Nov 29</span></div></div>
+    <div class="row"><span class="lab">FinCEN filing relief order</span><div class="track"><span class="dot reg" style="--x:44.4%"></span></div></div>
+    <div class="row"><span class="lab">UK FCA on AI agents</span><div class="track"><span class="dot reg" style="--x:44.4%"></span></div></div>
+    <div class="row"><span class="lab">FinCEN intrusion</span><div class="track"><span class="dot" style="--x:55.6%"></span></div></div>
+    <div class="row"><span class="lab">1Password breach</span><div class="track"><span class="dot" style="--x:66.7%"></span></div></div>
+    <div class="row"><span class="lab">SAP GitHub token theft</span><div class="track"><span class="dot" style="--x:77.8%"></span></div></div>
+    <div class="row"><span class="lab">Hex package registry</span><div class="track"><span class="dot" style="--x:77.8%"></span></div></div>
+    <div class="row"><span class="lab">Air Force Cloud One</span><div class="track"><span class="dot" style="--x:77.8%"></span></div></div>
+    <div class="row"><span class="lab">CISA KEV: Drupal, GeoServer</span><div class="track"><span class="dot reg" style="--x:77.8%"></span></div></div>
+    <div class="row"><span class="lab">College Board AI-assisted breach</span><div class="track"><span class="dot" style="--x:88.9%"></span></div></div>
+    <div class="key"><span><i></i>Incident or attack</span><span><i class="reg"></i>Government or regulator action</span><span>Dates are first public report</span></div>
+  </div>
+</div></header>
+
+<main class="band"><div class="wrap cols">
+  <section>
+    <h2>Notable cyber threats &amp; attacks</h2>
+    <p class="sub">Financial services, supply chain and third parties, operational risk, AI-enabled threats</p>
+    <ol>
+      <li><div class="meta"><b>AI-enabled · Third party</b> · Nov 28</div>
+        <h3><a href="https://www.foxnews.com/us/college-board-hacked-cyberattack-exposes-user-data-disrupts-financial-aid-service">College Board breach blamed on <q>sophisticated AI tools</q></a></h3>
+        <p>Attackers reached basic account details (mainly names and emails) for a small subset of users and triggered password resets. New account creation and CSS Profile access, which holds family income and tax data, were paused while impact is assessed. The organization reports <q>no evidence of improper access to our repository of test scores and content</q> and has notified the FBI.</p>
+        <p class="why">Another organization naming AI tooling in an intrusion: expect follow-on phishing aimed at families using the exposed names and emails.</p></li>
+      <li><div class="meta"><b>Government · Operational risk</b> · Nov 27, updated Nov 29</div>
+        <h3><a href="https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/">Air Force Cloud One breach: critical systems reportedly spared</a></h3>
+        <p>An AP source says the intrusion <q>did not impact any mission critical or classified systems</q>; the National Security Council and Homeland Security Council are involved in the investigation. <a href="https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/">Earlier reporting</a> said attackers exploited an unidentified software flaw; attackers and data loss are still unknown.</p></li>
+      <li><div class="meta"><b>Software supply chain</b> · Nov 27</div>
+        <h3><a href="https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/">SAP confirms incident; stolen tokens reportedly used on GitHub</a></h3>
+        <p>Der Spiegel reported attackers used employees' authentication tokens to copy and alter source code; Handelsblatt said SAP replaced signing keys, limited GitHub access and paused automated development operations. SAP: <q>Based on our investigation to date, we have found no evidence of unauthorized access to customer business data</q>. <q>None of the reports indicate that tampered code was incorporated into software delivered to SAP customers.</q></p>
+        <p class="why">SAP is core banking-adjacent software: ask the vendor which repositories were touched and whether any signed artifacts need re-verification.</p></li>
+      <li><div class="meta"><b>Software supply chain</b> · Nov 27 (incident Nov 23)</div>
+        <h3><a href="https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/">Hex package registry servers hit through a CVSS 10 flaw</a></h3>
+        <p>An unauthenticated deserialization bug (CVE-2026-129514) let an attacker run commands on six hex.pm servers for about 13 minutes. Hex found no tampered packages but cannot rule out exposure of emails, password hashes and 2FA secrets; it rotated signing keys and logged out all users.</p></li>
+      <li><div class="meta"><b>Software supply chain</b> · Nov 26</div>
+        <h3><a href="https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/">1Password breach exposes customer records and source code</a></h3>
+        <p>A compromised employee GitHub account was used to push malicious code to backend services and pull customer names, emails and account metadata; private source code and CI/CD access were also obtained. <q>We have no evidence that encrypted vaults were downloaded or accessed</q>.</p>
+        <p class="why">With SAP and Hex, three developer-pipeline compromises in one week: a prompt to check how your third-party program covers vendor build pipelines.</p></li>
+    </ol>
+  </section>
+
+  <section class="reglist">
+    <h2>Government &amp; regulator updates</h2>
+    <p class="sub">US and Canadian government, Canadian banking regulators, AI in financial services</p>
+    <ol>
+      <li><div class="meta"><b>CISA</b> · Nov 27</div>
+        <h3><a href="https://securityaffairs.com/204185/hacking/u-s-cisa-adds-drupal-core-and-geoserver-flaws-to-its-known-exploited-vulnerabilities-catalog.html">Drupal Core and GeoServer flaws added to KEV; due Nov 30</a></h3>
+        <p>Three exploited bugs: a Drupal Core installer flaw (CVE-2026-136716, CVSS 9.8) and two OSGeo GeoServer flaws (CVE-2026-120705, CVE-2026-129243). <q>CISA orders federal agencies to fix the vulnerabilities by November 30, 2026</q>.</p></li>
+      <li><div class="meta"><b>Treasury / FinCEN</b> · Nov 24–25</div>
+        <h3><a href="https://www.securityweek.com/us-treasurys-fincen-disconnects-systems-following-cyber-incident/">FinCEN systems partly offline; filing deadlines extended</a></h3>
+        <p><q>FinCEN is investigating a cybersecurity incident that resulted in unauthorized access to a limited subset of its systems.</q> BSA E-Filing remains up and a November 24 order extends deadlines for affected filers. No newer update found as of Nov 29.</p>
+        <p class="why">Watch for delays in BSA filing workflows and any later scope disclosure.</p></li>
+      <li><div class="meta"><b>AI in financial services · UK FCA</b> · Nov 24</div>
+        <h3><a href="https://insurancejournal.com/news/international/2026/11/24/893589.htm">FCA tells AI-agent builders to check for regulated activity</a></h3>
+        <p>Tech firms must consider whether their agents provide regulated financial services and engage with regulators if so. <q>The FCA did not name any companies and directed its guidance at those considering launching agentic products in the UK.</q></p>
+        <p class="why">A likely template for how OSFI and FCAC may frame agentic AI. OSFI's next touchpoint is its <a href="https://www.osfi-bsif.gc.ca/en/news/osfi-launches-its-competitive-prudential-initiative-putting-resilience-work-support-greater">virtual Industry Day on Dec 3</a>. No new Canadian Cyber Centre alerts since AL26-029 (Nov 17).</p></li>
+    </ol>
+  </section>
+</div></main>
+
+<footer class="band foot"><div class="wrap">Compiled from public reporting; quotes are verbatim from the linked sources. Updated every morning.</div></footer>
+<!-- page:end -->
+</body>
+</html>
